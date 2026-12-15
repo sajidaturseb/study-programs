@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Учебные программы · Аль-Вакт</title>
+  <meta name="description" content="Учебные программы Аль-Вакт на русском и татарском языках.">
+  <style>
+    :root{color-scheme:light;--green:#123f38;--gold:#c49c58;--paper:#f7f6ef}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--green);font:18px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+    header{padding:22px clamp(20px,5vw,80px);border-bottom:1px solid #d5ded2;display:flex;align-items:center;gap:12px;font-weight:800}
+    header span{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--green);color:#ecd49e;font-size:23px}
+    main{max-width:1150px;margin:auto;padding:clamp(42px,7vw,88px) 22px 90px}
+    .eyebrow{text-transform:uppercase;letter-spacing:.18em;color:#896b3b;font-size:13px;font-weight:850;margin:0 0 18px}
+    h1{font:700 clamp(45px,7vw,84px)/1.06 Georgia,Cambria,serif;letter-spacing:-.035em;margin:0 0 20px}
+    .intro{max-width:680px;color:#526a60;margin:0 0 45px}
+    .card{display:grid;grid-template-columns:1.15fr 1fr;overflow:hidden;border-radius:23px;background:#fff;border:1px solid #d8e0d4;box-shadow:0 22px 55px #183c2f14;text-decoration:none;color:inherit}
+    .card img{width:100%;height:100%;object-fit:cover;display:block}
+    .card-copy{padding:clamp(27px,4vw,55px);display:flex;flex-direction:column;justify-content:center}
+    .card small{color:#946d31;font-size:13px;font-weight:850;letter-spacing:.15em;text-transform:uppercase}
+    h2{font:700 clamp(38px,4vw,59px)/1.1 Georgia,Cambria,serif;margin:18px 0}
+    .card p{color:#54695f;margin:0 0 25px}.open{align-self:flex-start;border-radius:999px;background:var(--green);color:#fff;padding:12px 22px;font-weight:750}
+    a:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
+    @media(max-width:750px){.card{grid-template-columns:1fr}.card img{aspect-ratio:1200/630}.card-copy{padding:28px}}
+  </style>
+</head>
+<body>
+  <header><span aria-hidden="true">✦</span> Аль-Вакт · Учебные программы</header>
+  <main>
+    <p class="eyebrow">Библиотека программ</p>
+    <h1>Учебные программы</h1>
+    <p class="intro">Электронные программы на русском и татарском языках. Выберите предмет, чтобы открыть содержание и план занятий.</p>
+    <a class="card" href="fiqh/">
+      <img src="fiqh/cover.png" width="1200" height="630" alt="Обложка программы Фикх · Фикһ">
+      <div class="card-copy">
+        <small>Два года · 50 занятий</small>
+        <h2>Фикх · Фикһ</h2>
+        <p>Двухгодичная учебная программа на русском и татарском языках.</p>
+        <span class="open">Открыть программу →</span>
+      </div>
+    </a>
+  </main>
+</body>
+</html>
